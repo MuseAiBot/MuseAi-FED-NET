@@ -1,6 +1,8 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-FED-NET&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-FED-NET banner" />
 # MuseAi-FED-NET
+![FED NET hero banner](assets/hero.svg)
+
 > Inter FED NET — Easy Tether is the pipe, Muse is the operator: start, watch, heal, and share a phone-to-PC connection.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
