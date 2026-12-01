@@ -1,3 +1,14 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-FED-NET&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-FED-NET banner" />
+# MuseAi-FED-NET
+> Inter FED NET — Easy Tether is the pipe, Muse is the operator: start, watch, heal, and share a phone-to-PC connection.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+</div>
+---
+
 # Inter FED NET
 
 Inter FED NET separates the **pipe** from the **operator**. Easy Tether is the pipe: it creates the phone-to-PC connection. Muse is the operator: it starts the pipe, verifies that the internet really works, watches it, heals bounded failures, and—only when configured—shares the connection through FED NET.
