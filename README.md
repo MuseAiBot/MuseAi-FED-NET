@@ -1,5 +1,13 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-FED-NET&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-FED-NET banner" />
+
+
+## Screenshots
+
+![MuseAi FED-NET watchdog](assets/promo-watchdog.png)
+
+![MuseAi FED-NET signal loop](assets/signal-loop.gif)
+
 # MuseAi-FED-NET
 ![FED NET hero banner](assets/hero.svg)
 
