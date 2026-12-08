@@ -22,6 +22,14 @@
 
 Inter FED NET separates the **pipe** from the **operator**. Easy Tether is the pipe: it creates the phone-to-PC connection. Muse is the operator: it starts the pipe, verifies that the internet really works, watches it, heals bounded failures, and—only when configured—shares the connection through FED NET.
 
+## Diagrams
+
+![Pipe vs operator](images/pipe-vs-operator.png)
+
+![The three jobs](images/three-jobs.png)
+
+![Watchdog decision flow](images/watchdog-flow.png)
+
 ## The three jobs
 
 1. **Start** — connect the phone, launch Easy Tether, wait for the adapter, and prove the internet works.
