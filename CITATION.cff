@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-FED-NET, please cite it as below."
+type: software
+title: MuseAi-FED-NET
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "Inter FED NET — Easy Tether is the pipe, Muse is the operator: start, watch, heal, and share a phone-to-PC connection."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-FED-NET"
+url: "https://museaibot.github.io/MuseAi-FED-NET/"
+license: MIT
+keywords:
+  - connectivity
+  - css
+  - fed-net
+  - fedpromptly
+  - html
+  - javascript
+  - muse-ai
+  - museai
