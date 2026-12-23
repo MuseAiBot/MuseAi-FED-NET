@@ -41,3 +41,12 @@ Inter FED NET separates the **pipe** from the **operator**. Easy Tether is the p
 Muse can write, review, and diagnose this code from logs, but cannot live-test tethering here. Live proof requires Git-FED on his Windows PC, with his Android phone connected by USB, Easy Tether installed, administrator access available, and the required virtual network adapter present. The checklist in `tests/live-test-checklist.md` is the source of truth for that test.
 
 No install steps are included here; see `docs/setup.md`.
+
+
+## Gallery
+
+![banner-signal-field.png](assets/banner-signal-field.png)
+
+![promo-closed-by-default.png](assets/promo-closed-by-default.png)
+
+![watchdog-flow.png](images/watchdog-flow.png)
