@@ -8,7 +8,7 @@
 ![MuseAi FED-NET signal loop](assets/signal-loop.gif)
 
 # MuseAi-FED-NET
-![FED NET hero banner](assets/hero.svg)
+
 
 > Inter FED NET — Easy Tether is the pipe, Muse is the operator: start, watch, heal, and share a phone-to-PC connection.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
